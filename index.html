@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mosh Wycliff | Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="#home" class="logo">Mosh Wycliff</a>
+        <button class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <nav class="side-nav" id="sideNav">
+        <button class="nav-close" id="navClose">
+            <i class="fas fa-times"></i>
+        </button>
+        
+        <div class="profile-section">
+           <div class="about-image">
+                    <div class="about-image-placeholder">
+                        <img src="./images/0a5e0939-0f43-46dc-a61c-4123ea18c057.JPG" alt="PROFILE" height="300px" width="300px" class="about-image">
+                    </div>
+                </div>
+            <h3 class="profile-name">Mosh Wycliff</h3>
+            <p class="profile-title">Frontend Developer</p>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#about"><i class="fas fa-user"></i> About Me</a></li>
+            <li><a href="#skills"><i class="fas fa-code"></i> Skills</a></li>
+            <li><a href="#portfolio"><i class="fas fa-briefcase"></i> Portfolio</a></li>
+            <li><a href="#experience"><i class="fas fa-history"></i> Experience</a></li>
+            <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            <center> <li><a href="#referee"><i>My Referees</i></a></li></center>
+        </ul>
+        
+        <div class="theme-toggle-container">
+            <label class="theme-toggle">
+                <span class="toggle-text">Dark Mode</span>
+                <div class="toggle-switch">
+                    <input type="checkbox" id="themeToggle">
+                    <span class="slider"></span>
+                </div>
+            </label>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Hi, I'm Mosh Wycliff</h1>
+                <h2>Creative Frontend Developer</h2>
+                <p>I build responsive, user-friendly websites and web applications with modern technologies. Passionate about creating seamless digital experiences that delight users.</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">
+                        <i class="fas fa-eye" ></i> View My Work
+                    </a>
+                    <!-- Updated: WhatsApp direct button -->
+                    <a href="https://wa.me/256761339072?text=Hello%20Mosh%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch.%20I%27ve%20attached%20the%20relevant%20document%20for%20your%20reference.%0A%0APlease%20let%20me%20know%20if%20you%20need%20any%20further%20details.%20Looking%20forward%20to%20hearing%20from%20you%21%0A%0ABest%20regards%2C%0A%5BYour%2 Name%5D" 
+                       class="btn btn-secondary" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Frontend Developer with a Passion for Clean Code</h3>
+                    <p>With over 5 years of experience in frontend development, I specialize in creating responsive websites and web applications that work flawlessly across all devices. My journey began with a simple HTML page and has evolved into building complex SPAs with modern frameworks.</p>
+                    <p>I'm deeply committed to writing clean, maintainable code and ensuring accessibility is at the core of every project. My approach combines technical expertise with a keen eye for design to create interfaces that are both functional and beautiful.</p>
+                    
+                    <div class="philosophy">
+                        <h4>My Design Philosophy</h4>
+                        <p>"Simplicity is the ultimate sophistication." I believe in creating interfaces that feel intuitive and frictionless. By focusing on user needs and reducing cognitive load, I build experiences that users love to interact with.</p>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-image-placeholder">
+                        <img src="./images/66a8f9e8-0610-43aa-a2dd-4fee65d029c5.JPG" alt="PROFILE" height="300px" width="300px" class="about-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>My Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Languages</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> HTML5</li>
+                        <li><i class="fas fa-check"></i> CSS3/SCSS</li>
+                        <li><i class="fas fa-check"></i> JavaScript (ES6+)</li>
+                        <!-- <li><i class="fas fa-check"></i> TypeScript</li> -->
+                    </ul>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-laptop-code"></i> Frameworks & Libraries</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> React</li>
+                        <!-- <li><i class="fas fa-check"></i> Vue.js</li> -->
+                        <li><i class="fas fa-check"></i> Next.js</li>
+                        <!-- <li><i class="fas fa-check"></i> Redux</li> -->
+                    </ul>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Tools & Technologies</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Git & GitHub</li>
+                        <!-- <li><i class="fas fa-check"></i> Webpack</li> -->
+                        <li><i class="fas fa-check"></i> Figma</li>
+                        <!-- <li><i class="fas fa-check"></i> Jest</li> -->
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Portfolio Section -->
+        <section id="portfolio">
+            <h2>My Projects</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="card-img"><i class="fas fa-shopping-cart"></i></div>
+                    <div class="card-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Complete shopping experience with  WhatsApp & Email user interaction. Built with HTML CSS & JavaScript.</p>
+                        <div class="card-links">
+                            <a href="https://moshwycliff-spec.github.io/E-commerce/" class="card-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="card-link"><i class="fab fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-card">
+                    <div class="card-img"><i class="fas fa-plane"></i></div>
+                    <div class="card-content">
+                        <h3>House-Maid-Hiring Platform.</h3>
+                        <p>Mobile-first platform for fetchig application forms for both Applicants and those Hiring house maids with real-time availability updates with WhatsApp intergration .</p>
+                        <div class="card-links">
+                            <a href="#" class="card-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="card-link"><i class="fab fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-card">
+                    <div class="card-img"><i class="fas fa-chart-line"></i></div>
+                    <div class="card-content">
+                        <h3>Sick Bay Management-dashboard</h3>
+                        <p>Interactive dashboard for visualizing tracking students health  data with real-time updates. Built with HTML CSS & JavaScript.</p>
+                        <div class="card-links">
+                            <a href="https://moshwycliff-spec.github.io/sick-bay-sys/" class="card-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="card-link"><i class="fab fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-card">
+                    <div class="card-img"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="card-content">
+                        <h3>An Art Gallery </h3>
+                        <p>Responsive platform for course Art management with fuctional filters to sort out diff styles of artwork Built with HTML CSS and JavaScript.</p>
+                        <div class="card-links">
+                            <a href="https://moshwycliff-spec.github.io/art-work/" class="card-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="card-link"><i class="fab fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Experience Section -->
+        <section id="experience">
+            <h2>Work Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Senior Frontend Developer</h3>
+                        <span class="date">2025 - Present</span>
+                        <p>Lead development of responsive web applications using Nodejs, React and TypeScript. Implemented By Ponthius Paul%.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Frontend Developer</h3>
+                        <span class="date">2024 - 2025</span>
+                        <p>Developed multiple client websites using HTML5,CSS3 & JAVASCRIPT. Collaborated with designers to implement responsive UI components.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Junior Web Developer</h3>
+                        <span class="date">2023 - 2024</span>
+                        <p>Created responsive websites using HTML, CSS, and JavaScript. Implemented accessibility features and performed cross-browser testing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>moshwycliff@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h3>LinkedIn</h3>
+                            <p>linkedin.com/in/moshwycliff</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <h3>GitHub</h3>
+                            <p>github.com/moshwycliff-spec</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fab fa-twitter"></i>
+                        <div>
+                            <h3>Twitter</h3>
+                            <p>@moshwycliff</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Updated Contact Form -->
+                <div class="contact-form">
+                    <form id="whatsappForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email (Optional)</label>
+                            <input type="email" id="email" placeholder="your@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" placeholder="Hi Mosh, I came across your portfolio and would love to discuss..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!-- the referee section -->
+         <section id="referee">
+            <h2>References</h2>
+            <div class="container">
+                <div class="paul">
+                    <h5 class="txt" id="teach">Ponthius Paul</h5>
+                    <br>
+                    <p class="txt">`full stack develper who introduced me to tech!`</p>
+                    <p>`he always encouraged me not to stop and he always drafted my road map during the journey`</p>
+                    <br>
+                      <a href="https://wa.me/256778761022?text=Hello%20Paul%2C%0A%0AI%20came%20across%20Mosh's%20portfolio%20and%20would%20like%20to%20get%20in%20touch.%20I%27ve%20attached%20the%20relevant%20document%20for%20your%20reference.%0A%0APlease%20let%20me%20know%20if%20you%20need%20any%20further%20details.%20Looking%20forward%20to%20hearing%20from%20you%21%0A%0ABest%20regards%2C%0A%5BYour%20Name%5D" 
+                       class="btn btn-secondary" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Get the Reference
+                    </a>
+                </div>
+                <div class="paul">
+                    <h5 class="txt" id="teach">Wasswa Godfrey</h5>
+                    <br>
+                    <p class="txt">`He offered me with developer tools and also treated me a a student of his own</p>
+                    <p>and he as well shared to me with learning material`</p>
+                    <br>
+                      <a href="https://wa.me/256757074826?text=Hello%20Mosh%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch.%20I%27ve%20attached%20the%20relevant%20document%20for%20your%20reference.%0A%0APlease%20let%20me%20know%20if%20you%20need%20any%20further%20details.%20Looking%20forward%20to%20hearing%20from%20you%21%0A%0ABest%2 regards%2C%0A%5BYour%20Name%5D" 
+                       class="btn btn-secondary" target="_blank" id="btn">
+                        <i class="fab fa-whatsapp"></i> Get the Reference
+                    </a>
+                </div>
+            </div>
+         </section>
+    </main>
+    
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-dribbble"></i></a>
+        </div>
+        <p>&copy; 2026 Mosh Wycliff. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
